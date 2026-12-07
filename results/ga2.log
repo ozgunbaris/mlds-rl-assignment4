@@ -1,0 +1,2 @@
+  trained B= 108 sigmoid seed 0: F1 0.9547 (converged, 60918 steps, 52 s)
+GA result {'B': 18, 'activation': 'tanh', 'fitness': 0.9603604946526415} best ever {'B': 18, 'activation': 'tanh', 'fitness': 0.9603604946526415, 'uid': 63} 53 trainings, 56 s

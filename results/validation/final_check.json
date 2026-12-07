@@ -1,0 +1,26 @@
+{
+ "ga": {
+  "B": 18,
+  "activation": "tanh",
+  "epochs": 56,
+  "val_f1": 0.9603604946526415,
+  "test_mean": 0.9694213806103014,
+  "test_std": 0.003457695414108048,
+  "test_seed0": 0.9705839169798403,
+  "train_f1_final_mean": 0.9996132111323807,
+  "test_f1_tuning_model": 0.9634590310471001,
+  "val_f1_tuning_model": 0.9603604946526415
+ },
+ "bo": {
+  "B": 16,
+  "activation": "tanh",
+  "epochs": 56,
+  "val_f1": 0.9603641248754513,
+  "test_mean": 0.9704887165155425,
+  "test_std": 0.0025795239489374133,
+  "test_seed0": 0.9724038774312598,
+  "train_f1_final_mean": 0.9997980960431085,
+  "test_f1_tuning_model": 0.964321197366538,
+  "val_f1_tuning_model": 0.9603641248754513
+ }
+}

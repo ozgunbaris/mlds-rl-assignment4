@@ -1,0 +1,32 @@
+{
+ "relu_16": {
+  "epoch_patience": 0.9587951003220774,
+  "step_patience": 0.9587951003220774,
+  "steps_epoch_rule": 21896
+ },
+ "relu_128": {
+  "epoch_patience": 0.9477454522843753,
+  "step_patience": 0.9544909919533872,
+  "steps_epoch_rule": 6000
+ },
+ "relu_1024": {
+  "epoch_patience": 0.9108340844075642,
+  "step_patience": 0.9539575399982037,
+  "steps_epoch_rule": 1656
+ },
+ "tanh_16": {
+  "epoch_patience": 0.9615311119771214,
+  "step_patience": 0.9603641248754513,
+  "steps_epoch_rule": 42364
+ },
+ "tanh_128": {
+  "epoch_patience": 0.9555795536393763,
+  "step_patience": 0.9582993848079777,
+  "steps_epoch_rule": 16140
+ },
+ "tanh_1024": {
+  "epoch_patience": 0.899600357862419,
+  "step_patience": 0.958337904393867,
+  "steps_epoch_rule": 1832
+ }
+}

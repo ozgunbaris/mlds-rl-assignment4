@@ -1,0 +1,3269 @@
+{
+ "config": {
+  "pop_size": 12,
+  "n_offspring": 4,
+  "generations": 15,
+  "pc": 0.9,
+  "pm": 0.08333333333333333,
+  "scaling": "window",
+  "eps": 0.05,
+  "seed": 0
+ },
+ "generations": [
+  {
+   "generation": 0,
+   "mean": 0.9553818386946538,
+   "max": 0.9594348011920057,
+   "min": 0.9443022210668357,
+   "best_B": 74,
+   "best_activation": "tanh",
+   "best_age": 0,
+   "members": [
+    {
+     "uid": 0,
+     "B": 132,
+     "activation": "sigmoid",
+     "age": 0,
+     "fitness": 0.9505177271523589,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 1,
+     "B": 948,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9583786329554153,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 2,
+     "B": 663,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 3,
+     "B": 18,
+     "activation": "relu",
+     "age": 0,
+     "fitness": 0.9586451505054885,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 4,
+     "B": 112,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9588296025730898,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 5,
+     "B": 340,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 6,
+     "B": 94,
+     "activation": "sigmoid",
+     "age": 0,
+     "fitness": 0.952125822828825,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 7,
+     "B": 30,
+     "activation": "sigmoid",
+     "age": 0,
+     "fitness": 0.9443022210668357,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 8,
+     "B": 193,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9582993848079777,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 9,
+     "B": 108,
+     "activation": "sigmoid",
+     "age": 0,
+     "fitness": 0.9546948658804908,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 10,
+     "B": 111,
+     "activation": "sigmoid",
+     "age": 0,
+     "fitness": 0.952678046585625,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 11,
+     "B": 74,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9594348011920057,
+     "parents": [],
+     "born": 0
+    }
+   ]
+  },
+  {
+   "generation": 1,
+   "mean": 0.9575735855501817,
+   "max": 0.9594348011920057,
+   "min": 0.9528824612532005,
+   "best_B": 74,
+   "best_activation": "tanh",
+   "best_age": 1,
+   "members": [
+    {
+     "uid": 1,
+     "B": 948,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9583786329554153,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 2,
+     "B": 663,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 3,
+     "B": 18,
+     "activation": "relu",
+     "age": 1,
+     "fitness": 0.9586451505054885,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 4,
+     "B": 112,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9588296025730898,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 5,
+     "B": 340,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 8,
+     "B": 193,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9582993848079777,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 9,
+     "B": 108,
+     "activation": "sigmoid",
+     "age": 1,
+     "fitness": 0.9546948658804908,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 11,
+     "B": 74,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9594348011920057,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 12,
+     "B": 342,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9560846009645768,
+     "parents": [
+      5,
+      4
+     ],
+     "born": 1
+    },
+    {
+     "uid": 13,
+     "B": 193,
+     "activation": "relu",
+     "age": 0,
+     "fitness": 0.9528824612532005,
+     "parents": [
+      8,
+      11
+     ],
+     "born": 1
+    },
+    {
+     "uid": 14,
+     "B": 758,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9583125671767136,
+     "parents": [
+      3,
+      5
+     ],
+     "born": 1
+    },
+    {
+     "uid": 15,
+     "B": 18,
+     "activation": "relu",
+     "age": 0,
+     "fitness": 0.9586451505054885,
+     "parents": [
+      3,
+      4
+     ],
+     "born": 1
+    }
+   ]
+  },
+  {
+   "generation": 2,
+   "mean": 0.9574976679543385,
+   "max": 0.9594348011920057,
+   "min": 0.9528824612532005,
+   "best_B": 74,
+   "best_activation": "tanh",
+   "best_age": 2,
+   "members": [
+    {
+     "uid": 1,
+     "B": 948,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9583786329554153,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 3,
+     "B": 18,
+     "activation": "relu",
+     "age": 2,
+     "fitness": 0.9586451505054885,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 4,
+     "B": 112,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9588296025730898,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 11,
+     "B": 74,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9594348011920057,
+     "parents": [],
+     "born": 0
+    },
+    {
+     "uid": 12,
+     "B": 342,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9560846009645768,
+     "parents": [
+      5,
+      4
+     ],
+     "born": 1
+    },
+    {
+     "uid": 13,
+     "B": 193,
+     "activation": "relu",
+     "age": 1,
+     "fitness": 0.9528824612532005,
+     "parents": [
+      8,
+      11
+     ],
+     "born": 1
+    },
+    {
+     "uid": 14,
+     "B": 758,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9583125671767136,
+     "parents": [
+      3,
+      5
+     ],
+     "born": 1
+    },
+    {
+     "uid": 15,
+     "B": 18,
+     "activation": "relu",
+     "age": 1,
+     "fitness": 0.9586451505054885,
+     "parents": [
+      3,
+      4
+     ],
+     "born": 1
+    },
+    {
+     "uid": 16,
+     "B": 353,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      5,
+      14
+     ],
+     "born": 2
+    },
+    {
+     "uid": 17,
+     "B": 693,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      1,
+      4
+     ],
+     "born": 2
+    },
+    {
+     "uid": 18,
+     "B": 17,
+     "activation": "relu",
+     "age": 0,
+     "fitness": 0.9592372396606346,
+     "parents": [
+      3,
+      14
+     ],
+     "born": 2
+    },
+    {
+     "uid": 19,
+     "B": 666,
+     "activation": "relu",
+     "age": 0,
+     "fitness": 0.9534015217239518,
+     "parents": [
+      3,
+      2
+     ],
+     "born": 2
+    }
+   ]
+  },
+  {
+   "generation": 3,
+   "mean": 0.9563621202824454,
+   "max": 0.9592372396606346,
+   "min": 0.9488944145743528,
+   "best_B": 17,
+   "best_activation": "relu",
+   "best_age": 1,
+   "members": [
+    {
+     "uid": 12,
+     "B": 342,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9560846009645768,
+     "parents": [
+      5,
+      4
+     ],
+     "born": 1
+    },
+    {
+     "uid": 13,
+     "B": 193,
+     "activation": "relu",
+     "age": 2,
+     "fitness": 0.9528824612532005,
+     "parents": [
+      8,
+      11
+     ],
+     "born": 1
+    },
+    {
+     "uid": 14,
+     "B": 758,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9583125671767136,
+     "parents": [
+      3,
+      5
+     ],
+     "born": 1
+    },
+    {
+     "uid": 15,
+     "B": 18,
+     "activation": "relu",
+     "age": 2,
+     "fitness": 0.9586451505054885,
+     "parents": [
+      3,
+      4
+     ],
+     "born": 1
+    },
+    {
+     "uid": 16,
+     "B": 353,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      5,
+      14
+     ],
+     "born": 2
+    },
+    {
+     "uid": 17,
+     "B": 693,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      1,
+      4
+     ],
+     "born": 2
+    },
+    {
+     "uid": 18,
+     "B": 17,
+     "activation": "relu",
+     "age": 1,
+     "fitness": 0.9592372396606346,
+     "parents": [
+      3,
+      14
+     ],
+     "born": 2
+    },
+    {
+     "uid": 19,
+     "B": 666,
+     "activation": "relu",
+     "age": 1,
+     "fitness": 0.9534015217239518,
+     "parents": [
+      3,
+      2
+     ],
+     "born": 2
+    },
+    {
+     "uid": 20,
+     "B": 325,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      16,
+      18
+     ],
+     "born": 3
+    },
+    {
+     "uid": 21,
+     "B": 822,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      1,
+      16
+     ],
+     "born": 3
+    },
+    {
+     "uid": 22,
+     "B": 26,
+     "activation": "relu",
+     "age": 0,
+     "fitness": 0.9560913918011945,
+     "parents": [
+      15,
+      11
+     ],
+     "born": 3
+    },
+    {
+     "uid": 23,
+     "B": 350,
+     "activation": "sigmoid",
+     "age": 0,
+     "fitness": 0.9488944145743528,
+     "parents": [
+      12,
+      17
+     ],
+     "born": 3
+    }
+   ]
+  },
+  {
+   "generation": 4,
+   "mean": 0.9567012270649743,
+   "max": 0.9592372396606346,
+   "min": 0.9488944145743528,
+   "best_B": 17,
+   "best_activation": "relu",
+   "best_age": 2,
+   "members": [
+    {
+     "uid": 16,
+     "B": 353,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      5,
+      14
+     ],
+     "born": 2
+    },
+    {
+     "uid": 17,
+     "B": 693,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      1,
+      4
+     ],
+     "born": 2
+    },
+    {
+     "uid": 18,
+     "B": 17,
+     "activation": "relu",
+     "age": 2,
+     "fitness": 0.9592372396606346,
+     "parents": [
+      3,
+      14
+     ],
+     "born": 2
+    },
+    {
+     "uid": 19,
+     "B": 666,
+     "activation": "relu",
+     "age": 2,
+     "fitness": 0.9534015217239518,
+     "parents": [
+      3,
+      2
+     ],
+     "born": 2
+    },
+    {
+     "uid": 20,
+     "B": 325,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      16,
+      18
+     ],
+     "born": 3
+    },
+    {
+     "uid": 21,
+     "B": 822,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      1,
+      16
+     ],
+     "born": 3
+    },
+    {
+     "uid": 22,
+     "B": 26,
+     "activation": "relu",
+     "age": 1,
+     "fitness": 0.9560913918011945,
+     "parents": [
+      15,
+      11
+     ],
+     "born": 3
+    },
+    {
+     "uid": 23,
+     "B": 350,
+     "activation": "sigmoid",
+     "age": 1,
+     "fitness": 0.9488944145743528,
+     "parents": [
+      12,
+      17
+     ],
+     "born": 3
+    },
+    {
+     "uid": 24,
+     "B": 286,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      20,
+      20
+     ],
+     "born": 4
+    },
+    {
+     "uid": 25,
+     "B": 26,
+     "activation": "relu",
+     "age": 0,
+     "fitness": 0.9560913918011945,
+     "parents": [
+      22,
+      21
+     ],
+     "born": 4
+    },
+    {
+     "uid": 26,
+     "B": 353,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      16,
+      12
+     ],
+     "born": 4
+    },
+    {
+     "uid": 27,
+     "B": 693,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      17,
+      21
+     ],
+     "born": 4
+    }
+   ]
+  },
+  {
+   "generation": 5,
+   "mean": 0.9571116095455765,
+   "max": 0.9598517774467961,
+   "min": 0.9488944145743528,
+   "best_B": 20,
+   "best_activation": "tanh",
+   "best_age": 0,
+   "members": [
+    {
+     "uid": 20,
+     "B": 325,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      16,
+      18
+     ],
+     "born": 3
+    },
+    {
+     "uid": 21,
+     "B": 822,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      1,
+      16
+     ],
+     "born": 3
+    },
+    {
+     "uid": 22,
+     "B": 26,
+     "activation": "relu",
+     "age": 2,
+     "fitness": 0.9560913918011945,
+     "parents": [
+      15,
+      11
+     ],
+     "born": 3
+    },
+    {
+     "uid": 23,
+     "B": 350,
+     "activation": "sigmoid",
+     "age": 2,
+     "fitness": 0.9488944145743528,
+     "parents": [
+      12,
+      17
+     ],
+     "born": 3
+    },
+    {
+     "uid": 24,
+     "B": 286,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      20,
+      20
+     ],
+     "born": 4
+    },
+    {
+     "uid": 25,
+     "B": 26,
+     "activation": "relu",
+     "age": 1,
+     "fitness": 0.9560913918011945,
+     "parents": [
+      22,
+      21
+     ],
+     "born": 4
+    },
+    {
+     "uid": 26,
+     "B": 353,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      16,
+      12
+     ],
+     "born": 4
+    },
+    {
+     "uid": 27,
+     "B": 693,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      17,
+      21
+     ],
+     "born": 4
+    },
+    {
+     "uid": 28,
+     "B": 1016,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      21,
+      26
+     ],
+     "born": 5
+    },
+    {
+     "uid": 29,
+     "B": 20,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      25,
+      22
+     ],
+     "born": 5
+    },
+    {
+     "uid": 30,
+     "B": 24,
+     "activation": "relu",
+     "age": 0,
+     "fitness": 0.9571560518587827,
+     "parents": [
+      22,
+      24
+     ],
+     "born": 5
+    },
+    {
+     "uid": 31,
+     "B": 885,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      17,
+      27
+     ],
+     "born": 5
+    }
+   ]
+  },
+  {
+   "generation": 6,
+   "mean": 0.9569011707956584,
+   "max": 0.9598517774467961,
+   "min": 0.9458541441416127,
+   "best_B": 20,
+   "best_activation": "tanh",
+   "best_age": 1,
+   "members": [
+    {
+     "uid": 24,
+     "B": 286,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      20,
+      20
+     ],
+     "born": 4
+    },
+    {
+     "uid": 25,
+     "B": 26,
+     "activation": "relu",
+     "age": 2,
+     "fitness": 0.9560913918011945,
+     "parents": [
+      22,
+      21
+     ],
+     "born": 4
+    },
+    {
+     "uid": 26,
+     "B": 353,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      16,
+      12
+     ],
+     "born": 4
+    },
+    {
+     "uid": 27,
+     "B": 693,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      17,
+      21
+     ],
+     "born": 4
+    },
+    {
+     "uid": 28,
+     "B": 1016,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      21,
+      26
+     ],
+     "born": 5
+    },
+    {
+     "uid": 29,
+     "B": 20,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      25,
+      22
+     ],
+     "born": 5
+    },
+    {
+     "uid": 30,
+     "B": 24,
+     "activation": "relu",
+     "age": 1,
+     "fitness": 0.9571560518587827,
+     "parents": [
+      22,
+      24
+     ],
+     "born": 5
+    },
+    {
+     "uid": 31,
+     "B": 885,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      17,
+      27
+     ],
+     "born": 5
+    },
+    {
+     "uid": 32,
+     "B": 914,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.956606397234918,
+     "parents": [
+      21,
+      30
+     ],
+     "born": 6
+    },
+    {
+     "uid": 33,
+     "B": 26,
+     "activation": "sigmoid",
+     "age": 0,
+     "fitness": 0.9458541441416127,
+     "parents": [
+      25,
+      25
+     ],
+     "born": 6
+    },
+    {
+     "uid": 34,
+     "B": 885,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      31,
+      30
+     ],
+     "born": 6
+    },
+    {
+     "uid": 35,
+     "B": 999,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      28,
+      25
+     ],
+     "born": 6
+    }
+   ]
+  },
+  {
+   "generation": 7,
+   "mean": 0.9571346736655674,
+   "max": 0.9598517774467961,
+   "min": 0.9458541441416127,
+   "best_B": 20,
+   "best_activation": "tanh",
+   "best_age": 2,
+   "members": [
+    {
+     "uid": 28,
+     "B": 1016,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      21,
+      26
+     ],
+     "born": 5
+    },
+    {
+     "uid": 29,
+     "B": 20,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      25,
+      22
+     ],
+     "born": 5
+    },
+    {
+     "uid": 30,
+     "B": 24,
+     "activation": "relu",
+     "age": 2,
+     "fitness": 0.9571560518587827,
+     "parents": [
+      22,
+      24
+     ],
+     "born": 5
+    },
+    {
+     "uid": 31,
+     "B": 885,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      17,
+      27
+     ],
+     "born": 5
+    },
+    {
+     "uid": 32,
+     "B": 914,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.956606397234918,
+     "parents": [
+      21,
+      30
+     ],
+     "born": 6
+    },
+    {
+     "uid": 33,
+     "B": 26,
+     "activation": "sigmoid",
+     "age": 1,
+     "fitness": 0.9458541441416127,
+     "parents": [
+      25,
+      25
+     ],
+     "born": 6
+    },
+    {
+     "uid": 34,
+     "B": 885,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      31,
+      30
+     ],
+     "born": 6
+    },
+    {
+     "uid": 35,
+     "B": 999,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      28,
+      25
+     ],
+     "born": 6
+    },
+    {
+     "uid": 36,
+     "B": 874,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      34,
+      29
+     ],
+     "born": 7
+    },
+    {
+     "uid": 37,
+     "B": 307,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      34,
+      24
+     ],
+     "born": 7
+    },
+    {
+     "uid": 38,
+     "B": 892,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      34,
+      28
+     ],
+     "born": 7
+    },
+    {
+     "uid": 39,
+     "B": 888,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      27,
+      29
+     ],
+     "born": 7
+    }
+   ]
+  },
+  {
+   "generation": 8,
+   "mean": 0.9572230389946337,
+   "max": 0.9599127430682202,
+   "min": 0.9458541441416127,
+   "best_B": 24,
+   "best_activation": "tanh",
+   "best_age": 0,
+   "members": [
+    {
+     "uid": 32,
+     "B": 914,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.956606397234918,
+     "parents": [
+      21,
+      30
+     ],
+     "born": 6
+    },
+    {
+     "uid": 33,
+     "B": 26,
+     "activation": "sigmoid",
+     "age": 2,
+     "fitness": 0.9458541441416127,
+     "parents": [
+      25,
+      25
+     ],
+     "born": 6
+    },
+    {
+     "uid": 34,
+     "B": 885,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      31,
+      30
+     ],
+     "born": 6
+    },
+    {
+     "uid": 35,
+     "B": 999,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      28,
+      25
+     ],
+     "born": 6
+    },
+    {
+     "uid": 36,
+     "B": 874,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      34,
+      29
+     ],
+     "born": 7
+    },
+    {
+     "uid": 37,
+     "B": 307,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      34,
+      24
+     ],
+     "born": 7
+    },
+    {
+     "uid": 38,
+     "B": 892,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      34,
+      28
+     ],
+     "born": 7
+    },
+    {
+     "uid": 39,
+     "B": 888,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      27,
+      29
+     ],
+     "born": 7
+    },
+    {
+     "uid": 40,
+     "B": 888,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      39,
+      38
+     ],
+     "born": 8
+    },
+    {
+     "uid": 41,
+     "B": 21,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9593373227212354,
+     "parents": [
+      29,
+      28
+     ],
+     "born": 8
+    },
+    {
+     "uid": 42,
+     "B": 24,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9599127430682202,
+     "parents": [
+      34,
+      30
+     ],
+     "born": 8
+    },
+    {
+     "uid": 43,
+     "B": 24,
+     "activation": "relu",
+     "age": 0,
+     "fitness": 0.9571560518587827,
+     "parents": [
+      30,
+      36
+     ],
+     "born": 8
+    }
+   ]
+  },
+  {
+   "generation": 9,
+   "mean": 0.9585726625763669,
+   "max": 0.9599127430682202,
+   "min": 0.9571560518587827,
+   "best_B": 24,
+   "best_activation": "tanh",
+   "best_age": 1,
+   "members": [
+    {
+     "uid": 36,
+     "B": 874,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      34,
+      29
+     ],
+     "born": 7
+    },
+    {
+     "uid": 37,
+     "B": 307,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      34,
+      24
+     ],
+     "born": 7
+    },
+    {
+     "uid": 38,
+     "B": 892,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      34,
+      28
+     ],
+     "born": 7
+    },
+    {
+     "uid": 39,
+     "B": 888,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      27,
+      29
+     ],
+     "born": 7
+    },
+    {
+     "uid": 40,
+     "B": 888,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      39,
+      38
+     ],
+     "born": 8
+    },
+    {
+     "uid": 41,
+     "B": 21,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9593373227212354,
+     "parents": [
+      29,
+      28
+     ],
+     "born": 8
+    },
+    {
+     "uid": 42,
+     "B": 24,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9599127430682202,
+     "parents": [
+      34,
+      30
+     ],
+     "born": 8
+    },
+    {
+     "uid": 43,
+     "B": 24,
+     "activation": "relu",
+     "age": 1,
+     "fitness": 0.9571560518587827,
+     "parents": [
+      30,
+      36
+     ],
+     "born": 8
+    },
+    {
+     "uid": 44,
+     "B": 24,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9599127430682202,
+     "parents": [
+      41,
+      32
+     ],
+     "born": 9
+    },
+    {
+     "uid": 45,
+     "B": 21,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9593373227212354,
+     "parents": [
+      41,
+      41
+     ],
+     "born": 9
+    },
+    {
+     "uid": 46,
+     "B": 770,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      35,
+      32
+     ],
+     "born": 9
+    },
+    {
+     "uid": 47,
+     "B": 314,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9582993848079777,
+     "parents": [
+      37,
+      40
+     ],
+     "born": 9
+    }
+   ]
+  },
+  {
+   "generation": 10,
+   "mean": 0.9587501926197491,
+   "max": 0.9599127430682202,
+   "min": 0.9571560518587827,
+   "best_B": 24,
+   "best_activation": "tanh",
+   "best_age": 2,
+   "members": [
+    {
+     "uid": 40,
+     "B": 888,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      39,
+      38
+     ],
+     "born": 8
+    },
+    {
+     "uid": 41,
+     "B": 21,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9593373227212354,
+     "parents": [
+      29,
+      28
+     ],
+     "born": 8
+    },
+    {
+     "uid": 42,
+     "B": 24,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9599127430682202,
+     "parents": [
+      34,
+      30
+     ],
+     "born": 8
+    },
+    {
+     "uid": 43,
+     "B": 24,
+     "activation": "relu",
+     "age": 2,
+     "fitness": 0.9571560518587827,
+     "parents": [
+      30,
+      36
+     ],
+     "born": 8
+    },
+    {
+     "uid": 44,
+     "B": 24,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9599127430682202,
+     "parents": [
+      41,
+      32
+     ],
+     "born": 9
+    },
+    {
+     "uid": 45,
+     "B": 21,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9593373227212354,
+     "parents": [
+      41,
+      41
+     ],
+     "born": 9
+    },
+    {
+     "uid": 46,
+     "B": 770,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      35,
+      32
+     ],
+     "born": 9
+    },
+    {
+     "uid": 47,
+     "B": 314,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9582993848079777,
+     "parents": [
+      37,
+      40
+     ],
+     "born": 9
+    },
+    {
+     "uid": 48,
+     "B": 888,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      40,
+      47
+     ],
+     "born": 10
+    },
+    {
+     "uid": 49,
+     "B": 100,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      45,
+      39
+     ],
+     "born": 10
+    },
+    {
+     "uid": 50,
+     "B": 344,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      37,
+      45
+     ],
+     "born": 10
+    },
+    {
+     "uid": 51,
+     "B": 24,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9599127430682202,
+     "parents": [
+      39,
+      42
+     ],
+     "born": 10
+    }
+   ]
+  },
+  {
+   "generation": 11,
+   "mean": 0.9590705020086571,
+   "max": 0.9599683075397692,
+   "min": 0.9577823825476317,
+   "best_B": 34,
+   "best_activation": "tanh",
+   "best_age": 0,
+   "members": [
+    {
+     "uid": 44,
+     "B": 24,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9599127430682202,
+     "parents": [
+      41,
+      32
+     ],
+     "born": 9
+    },
+    {
+     "uid": 45,
+     "B": 21,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9593373227212354,
+     "parents": [
+      41,
+      41
+     ],
+     "born": 9
+    },
+    {
+     "uid": 46,
+     "B": 770,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9577823825476317,
+     "parents": [
+      35,
+      32
+     ],
+     "born": 9
+    },
+    {
+     "uid": 47,
+     "B": 314,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9582993848079777,
+     "parents": [
+      37,
+      40
+     ],
+     "born": 9
+    },
+    {
+     "uid": 48,
+     "B": 888,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      40,
+      47
+     ],
+     "born": 10
+    },
+    {
+     "uid": 49,
+     "B": 100,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      45,
+      39
+     ],
+     "born": 10
+    },
+    {
+     "uid": 50,
+     "B": 344,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      37,
+      45
+     ],
+     "born": 10
+    },
+    {
+     "uid": 51,
+     "B": 24,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9599127430682202,
+     "parents": [
+      39,
+      42
+     ],
+     "born": 10
+    },
+    {
+     "uid": 52,
+     "B": 20,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      44,
+      50
+     ],
+     "born": 11
+    },
+    {
+     "uid": 53,
+     "B": 34,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9599683075397692,
+     "parents": [
+      45,
+      46
+     ],
+     "born": 11
+    },
+    {
+     "uid": 54,
+     "B": 25,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9599127430682202,
+     "parents": [
+      44,
+      41
+     ],
+     "born": 11
+    },
+    {
+     "uid": 55,
+     "B": 816,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9588549066542129,
+     "parents": [
+      49,
+      42
+     ],
+     "born": 11
+    }
+   ]
+  },
+  {
+   "generation": 12,
+   "mean": 0.9592105905827887,
+   "max": 0.9599683075397692,
+   "min": 0.958337904393867,
+   "best_B": 34,
+   "best_activation": "tanh",
+   "best_age": 1,
+   "members": [
+    {
+     "uid": 48,
+     "B": 888,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      40,
+      47
+     ],
+     "born": 10
+    },
+    {
+     "uid": 49,
+     "B": 100,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      45,
+      39
+     ],
+     "born": 10
+    },
+    {
+     "uid": 50,
+     "B": 344,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      37,
+      45
+     ],
+     "born": 10
+    },
+    {
+     "uid": 51,
+     "B": 24,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9599127430682202,
+     "parents": [
+      39,
+      42
+     ],
+     "born": 10
+    },
+    {
+     "uid": 52,
+     "B": 20,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      44,
+      50
+     ],
+     "born": 11
+    },
+    {
+     "uid": 53,
+     "B": 34,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9599683075397692,
+     "parents": [
+      45,
+      46
+     ],
+     "born": 11
+    },
+    {
+     "uid": 54,
+     "B": 25,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9599127430682202,
+     "parents": [
+      44,
+      41
+     ],
+     "born": 11
+    },
+    {
+     "uid": 55,
+     "B": 816,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9588549066542129,
+     "parents": [
+      49,
+      42
+     ],
+     "born": 11
+    },
+    {
+     "uid": 56,
+     "B": 34,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9599683075397692,
+     "parents": [
+      45,
+      53
+     ],
+     "born": 12
+    },
+    {
+     "uid": 57,
+     "B": 777,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      48,
+      52
+     ],
+     "born": 12
+    },
+    {
+     "uid": 58,
+     "B": 328,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9588549066542129,
+     "parents": [
+      50,
+      55
+     ],
+     "born": 12
+    },
+    {
+     "uid": 59,
+     "B": 20,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      52,
+      45
+     ],
+     "born": 12
+    }
+   ]
+  },
+  {
+   "generation": 13,
+   "mean": 0.959362093103998,
+   "max": 0.9603604946526415,
+   "min": 0.9570843349396025,
+   "best_B": 18,
+   "best_activation": "tanh",
+   "best_age": 0,
+   "members": [
+    {
+     "uid": 52,
+     "B": 20,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      44,
+      50
+     ],
+     "born": 11
+    },
+    {
+     "uid": 53,
+     "B": 34,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9599683075397692,
+     "parents": [
+      45,
+      46
+     ],
+     "born": 11
+    },
+    {
+     "uid": 54,
+     "B": 25,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9599127430682202,
+     "parents": [
+      44,
+      41
+     ],
+     "born": 11
+    },
+    {
+     "uid": 55,
+     "B": 816,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9588549066542129,
+     "parents": [
+      49,
+      42
+     ],
+     "born": 11
+    },
+    {
+     "uid": 56,
+     "B": 34,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9599683075397692,
+     "parents": [
+      45,
+      53
+     ],
+     "born": 12
+    },
+    {
+     "uid": 57,
+     "B": 777,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      48,
+      52
+     ],
+     "born": 12
+    },
+    {
+     "uid": 58,
+     "B": 328,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9588549066542129,
+     "parents": [
+      50,
+      55
+     ],
+     "born": 12
+    },
+    {
+     "uid": 59,
+     "B": 20,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      52,
+      45
+     ],
+     "born": 12
+    },
+    {
+     "uid": 60,
+     "B": 20,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      59,
+      53
+     ],
+     "born": 13
+    },
+    {
+     "uid": 61,
+     "B": 25,
+     "activation": "relu",
+     "age": 0,
+     "fitness": 0.9570843349396025,
+     "parents": [
+      52,
+      51
+     ],
+     "born": 13
+    },
+    {
+     "uid": 62,
+     "B": 42,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9594478794652931,
+     "parents": [
+      54,
+      58
+     ],
+     "born": 13
+    },
+    {
+     "uid": 63,
+     "B": 18,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9603604946526415,
+     "parents": [
+      52,
+      59
+     ],
+     "born": 13
+    }
+   ]
+  },
+  {
+   "generation": 14,
+   "mean": 0.9592766546454429,
+   "max": 0.9603604946526415,
+   "min": 0.9570843349396025,
+   "best_B": 18,
+   "best_activation": "tanh",
+   "best_age": 1,
+   "members": [
+    {
+     "uid": 56,
+     "B": 34,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9599683075397692,
+     "parents": [
+      45,
+      53
+     ],
+     "born": 12
+    },
+    {
+     "uid": 57,
+     "B": 777,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.958337904393867,
+     "parents": [
+      48,
+      52
+     ],
+     "born": 12
+    },
+    {
+     "uid": 58,
+     "B": 328,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9588549066542129,
+     "parents": [
+      50,
+      55
+     ],
+     "born": 12
+    },
+    {
+     "uid": 59,
+     "B": 20,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      52,
+      45
+     ],
+     "born": 12
+    },
+    {
+     "uid": 60,
+     "B": 20,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      59,
+      53
+     ],
+     "born": 13
+    },
+    {
+     "uid": 61,
+     "B": 25,
+     "activation": "relu",
+     "age": 1,
+     "fitness": 0.9570843349396025,
+     "parents": [
+      52,
+      51
+     ],
+     "born": 13
+    },
+    {
+     "uid": 62,
+     "B": 42,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9594478794652931,
+     "parents": [
+      54,
+      58
+     ],
+     "born": 13
+    },
+    {
+     "uid": 63,
+     "B": 18,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9603604946526415,
+     "parents": [
+      52,
+      59
+     ],
+     "born": 13
+    },
+    {
+     "uid": 64,
+     "B": 34,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9599683075397692,
+     "parents": [
+      56,
+      60
+     ],
+     "born": 14
+    },
+    {
+     "uid": 65,
+     "B": 339,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.958337904393867,
+     "parents": [
+      58,
+      62
+     ],
+     "born": 14
+    },
+    {
+     "uid": 66,
+     "B": 20,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      63,
+      59
+     ],
+     "born": 14
+    },
+    {
+     "uid": 67,
+     "B": 27,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9594044838259042,
+     "parents": [
+      54,
+      62
+     ],
+     "born": 14
+    }
+   ]
+  },
+  {
+   "generation": 15,
+   "mean": 0.9594996627839292,
+   "max": 0.9603604946526415,
+   "min": 0.9570843349396025,
+   "best_B": 18,
+   "best_activation": "tanh",
+   "best_age": 2,
+   "members": [
+    {
+     "uid": 60,
+     "B": 20,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      59,
+      53
+     ],
+     "born": 13
+    },
+    {
+     "uid": 61,
+     "B": 25,
+     "activation": "relu",
+     "age": 2,
+     "fitness": 0.9570843349396025,
+     "parents": [
+      52,
+      51
+     ],
+     "born": 13
+    },
+    {
+     "uid": 62,
+     "B": 42,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9594478794652931,
+     "parents": [
+      54,
+      58
+     ],
+     "born": 13
+    },
+    {
+     "uid": 63,
+     "B": 18,
+     "activation": "tanh",
+     "age": 2,
+     "fitness": 0.9603604946526415,
+     "parents": [
+      52,
+      59
+     ],
+     "born": 13
+    },
+    {
+     "uid": 64,
+     "B": 34,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9599683075397692,
+     "parents": [
+      56,
+      60
+     ],
+     "born": 14
+    },
+    {
+     "uid": 65,
+     "B": 339,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.958337904393867,
+     "parents": [
+      58,
+      62
+     ],
+     "born": 14
+    },
+    {
+     "uid": 66,
+     "B": 20,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      63,
+      59
+     ],
+     "born": 14
+    },
+    {
+     "uid": 67,
+     "B": 27,
+     "activation": "tanh",
+     "age": 1,
+     "fitness": 0.9594044838259042,
+     "parents": [
+      54,
+      62
+     ],
+     "born": 14
+    },
+    {
+     "uid": 68,
+     "B": 45,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9599985247656484,
+     "parents": [
+      64,
+      65
+     ],
+     "born": 15
+    },
+    {
+     "uid": 69,
+     "B": 20,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9598517774467961,
+     "parents": [
+      60,
+      56
+     ],
+     "born": 15
+    },
+    {
+     "uid": 70,
+     "B": 18,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9603604946526415,
+     "parents": [
+      58,
+      63
+     ],
+     "born": 15
+    },
+    {
+     "uid": 71,
+     "B": 51,
+     "activation": "tanh",
+     "age": 0,
+     "fitness": 0.9594781968313949,
+     "parents": [
+      59,
+      56
+     ],
+     "born": 15
+    }
+   ]
+  }
+ ],
+ "individuals": [
+  {
+   "uid": 0,
+   "B": 132,
+   "activation": "sigmoid",
+   "age": 0,
+   "fitness": 0.9505177271523589,
+   "parents": [],
+   "born": 0
+  },
+  {
+   "uid": 1,
+   "B": 948,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9583786329554153,
+   "parents": [],
+   "born": 0
+  },
+  {
+   "uid": 2,
+   "B": 663,
+   "activation": "tanh",
+   "age": 1,
+   "fitness": 0.958337904393867,
+   "parents": [],
+   "born": 0
+  },
+  {
+   "uid": 3,
+   "B": 18,
+   "activation": "relu",
+   "age": 2,
+   "fitness": 0.9586451505054885,
+   "parents": [],
+   "born": 0
+  },
+  {
+   "uid": 4,
+   "B": 112,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9588296025730898,
+   "parents": [],
+   "born": 0
+  },
+  {
+   "uid": 5,
+   "B": 340,
+   "activation": "tanh",
+   "age": 1,
+   "fitness": 0.958337904393867,
+   "parents": [],
+   "born": 0
+  },
+  {
+   "uid": 6,
+   "B": 94,
+   "activation": "sigmoid",
+   "age": 0,
+   "fitness": 0.952125822828825,
+   "parents": [],
+   "born": 0
+  },
+  {
+   "uid": 7,
+   "B": 30,
+   "activation": "sigmoid",
+   "age": 0,
+   "fitness": 0.9443022210668357,
+   "parents": [],
+   "born": 0
+  },
+  {
+   "uid": 8,
+   "B": 193,
+   "activation": "tanh",
+   "age": 1,
+   "fitness": 0.9582993848079777,
+   "parents": [],
+   "born": 0
+  },
+  {
+   "uid": 9,
+   "B": 108,
+   "activation": "sigmoid",
+   "age": 1,
+   "fitness": 0.9546948658804908,
+   "parents": [],
+   "born": 0
+  },
+  {
+   "uid": 10,
+   "B": 111,
+   "activation": "sigmoid",
+   "age": 0,
+   "fitness": 0.952678046585625,
+   "parents": [],
+   "born": 0
+  },
+  {
+   "uid": 11,
+   "B": 74,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9594348011920057,
+   "parents": [],
+   "born": 0
+  },
+  {
+   "uid": 12,
+   "B": 342,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9560846009645768,
+   "parents": [
+    5,
+    4
+   ],
+   "born": 1
+  },
+  {
+   "uid": 13,
+   "B": 193,
+   "activation": "relu",
+   "age": 2,
+   "fitness": 0.9528824612532005,
+   "parents": [
+    8,
+    11
+   ],
+   "born": 1
+  },
+  {
+   "uid": 14,
+   "B": 758,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9583125671767136,
+   "parents": [
+    3,
+    5
+   ],
+   "born": 1
+  },
+  {
+   "uid": 15,
+   "B": 18,
+   "activation": "relu",
+   "age": 2,
+   "fitness": 0.9586451505054885,
+   "parents": [
+    3,
+    4
+   ],
+   "born": 1
+  },
+  {
+   "uid": 16,
+   "B": 353,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    5,
+    14
+   ],
+   "born": 2
+  },
+  {
+   "uid": 17,
+   "B": 693,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9577823825476317,
+   "parents": [
+    1,
+    4
+   ],
+   "born": 2
+  },
+  {
+   "uid": 18,
+   "B": 17,
+   "activation": "relu",
+   "age": 2,
+   "fitness": 0.9592372396606346,
+   "parents": [
+    3,
+    14
+   ],
+   "born": 2
+  },
+  {
+   "uid": 19,
+   "B": 666,
+   "activation": "relu",
+   "age": 2,
+   "fitness": 0.9534015217239518,
+   "parents": [
+    3,
+    2
+   ],
+   "born": 2
+  },
+  {
+   "uid": 20,
+   "B": 325,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    16,
+    18
+   ],
+   "born": 3
+  },
+  {
+   "uid": 21,
+   "B": 822,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    1,
+    16
+   ],
+   "born": 3
+  },
+  {
+   "uid": 22,
+   "B": 26,
+   "activation": "relu",
+   "age": 2,
+   "fitness": 0.9560913918011945,
+   "parents": [
+    15,
+    11
+   ],
+   "born": 3
+  },
+  {
+   "uid": 23,
+   "B": 350,
+   "activation": "sigmoid",
+   "age": 2,
+   "fitness": 0.9488944145743528,
+   "parents": [
+    12,
+    17
+   ],
+   "born": 3
+  },
+  {
+   "uid": 24,
+   "B": 286,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9577823825476317,
+   "parents": [
+    20,
+    20
+   ],
+   "born": 4
+  },
+  {
+   "uid": 25,
+   "B": 26,
+   "activation": "relu",
+   "age": 2,
+   "fitness": 0.9560913918011945,
+   "parents": [
+    22,
+    21
+   ],
+   "born": 4
+  },
+  {
+   "uid": 26,
+   "B": 353,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    16,
+    12
+   ],
+   "born": 4
+  },
+  {
+   "uid": 27,
+   "B": 693,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9577823825476317,
+   "parents": [
+    17,
+    21
+   ],
+   "born": 4
+  },
+  {
+   "uid": 28,
+   "B": 1016,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    21,
+    26
+   ],
+   "born": 5
+  },
+  {
+   "uid": 29,
+   "B": 20,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9598517774467961,
+   "parents": [
+    25,
+    22
+   ],
+   "born": 5
+  },
+  {
+   "uid": 30,
+   "B": 24,
+   "activation": "relu",
+   "age": 2,
+   "fitness": 0.9571560518587827,
+   "parents": [
+    22,
+    24
+   ],
+   "born": 5
+  },
+  {
+   "uid": 31,
+   "B": 885,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    17,
+    27
+   ],
+   "born": 5
+  },
+  {
+   "uid": 32,
+   "B": 914,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.956606397234918,
+   "parents": [
+    21,
+    30
+   ],
+   "born": 6
+  },
+  {
+   "uid": 33,
+   "B": 26,
+   "activation": "sigmoid",
+   "age": 2,
+   "fitness": 0.9458541441416127,
+   "parents": [
+    25,
+    25
+   ],
+   "born": 6
+  },
+  {
+   "uid": 34,
+   "B": 885,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    31,
+    30
+   ],
+   "born": 6
+  },
+  {
+   "uid": 35,
+   "B": 999,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    28,
+    25
+   ],
+   "born": 6
+  },
+  {
+   "uid": 36,
+   "B": 874,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    34,
+    29
+   ],
+   "born": 7
+  },
+  {
+   "uid": 37,
+   "B": 307,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9577823825476317,
+   "parents": [
+    34,
+    24
+   ],
+   "born": 7
+  },
+  {
+   "uid": 38,
+   "B": 892,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    34,
+    28
+   ],
+   "born": 7
+  },
+  {
+   "uid": 39,
+   "B": 888,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    27,
+    29
+   ],
+   "born": 7
+  },
+  {
+   "uid": 40,
+   "B": 888,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    39,
+    38
+   ],
+   "born": 8
+  },
+  {
+   "uid": 41,
+   "B": 21,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9593373227212354,
+   "parents": [
+    29,
+    28
+   ],
+   "born": 8
+  },
+  {
+   "uid": 42,
+   "B": 24,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9599127430682202,
+   "parents": [
+    34,
+    30
+   ],
+   "born": 8
+  },
+  {
+   "uid": 43,
+   "B": 24,
+   "activation": "relu",
+   "age": 2,
+   "fitness": 0.9571560518587827,
+   "parents": [
+    30,
+    36
+   ],
+   "born": 8
+  },
+  {
+   "uid": 44,
+   "B": 24,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9599127430682202,
+   "parents": [
+    41,
+    32
+   ],
+   "born": 9
+  },
+  {
+   "uid": 45,
+   "B": 21,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9593373227212354,
+   "parents": [
+    41,
+    41
+   ],
+   "born": 9
+  },
+  {
+   "uid": 46,
+   "B": 770,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9577823825476317,
+   "parents": [
+    35,
+    32
+   ],
+   "born": 9
+  },
+  {
+   "uid": 47,
+   "B": 314,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9582993848079777,
+   "parents": [
+    37,
+    40
+   ],
+   "born": 9
+  },
+  {
+   "uid": 48,
+   "B": 888,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    40,
+    47
+   ],
+   "born": 10
+  },
+  {
+   "uid": 49,
+   "B": 100,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    45,
+    39
+   ],
+   "born": 10
+  },
+  {
+   "uid": 50,
+   "B": 344,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    37,
+    45
+   ],
+   "born": 10
+  },
+  {
+   "uid": 51,
+   "B": 24,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9599127430682202,
+   "parents": [
+    39,
+    42
+   ],
+   "born": 10
+  },
+  {
+   "uid": 52,
+   "B": 20,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9598517774467961,
+   "parents": [
+    44,
+    50
+   ],
+   "born": 11
+  },
+  {
+   "uid": 53,
+   "B": 34,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9599683075397692,
+   "parents": [
+    45,
+    46
+   ],
+   "born": 11
+  },
+  {
+   "uid": 54,
+   "B": 25,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9599127430682202,
+   "parents": [
+    44,
+    41
+   ],
+   "born": 11
+  },
+  {
+   "uid": 55,
+   "B": 816,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9588549066542129,
+   "parents": [
+    49,
+    42
+   ],
+   "born": 11
+  },
+  {
+   "uid": 56,
+   "B": 34,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9599683075397692,
+   "parents": [
+    45,
+    53
+   ],
+   "born": 12
+  },
+  {
+   "uid": 57,
+   "B": 777,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.958337904393867,
+   "parents": [
+    48,
+    52
+   ],
+   "born": 12
+  },
+  {
+   "uid": 58,
+   "B": 328,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9588549066542129,
+   "parents": [
+    50,
+    55
+   ],
+   "born": 12
+  },
+  {
+   "uid": 59,
+   "B": 20,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9598517774467961,
+   "parents": [
+    52,
+    45
+   ],
+   "born": 12
+  },
+  {
+   "uid": 60,
+   "B": 20,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9598517774467961,
+   "parents": [
+    59,
+    53
+   ],
+   "born": 13
+  },
+  {
+   "uid": 61,
+   "B": 25,
+   "activation": "relu",
+   "age": 2,
+   "fitness": 0.9570843349396025,
+   "parents": [
+    52,
+    51
+   ],
+   "born": 13
+  },
+  {
+   "uid": 62,
+   "B": 42,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9594478794652931,
+   "parents": [
+    54,
+    58
+   ],
+   "born": 13
+  },
+  {
+   "uid": 63,
+   "B": 18,
+   "activation": "tanh",
+   "age": 2,
+   "fitness": 0.9603604946526415,
+   "parents": [
+    52,
+    59
+   ],
+   "born": 13
+  },
+  {
+   "uid": 64,
+   "B": 34,
+   "activation": "tanh",
+   "age": 1,
+   "fitness": 0.9599683075397692,
+   "parents": [
+    56,
+    60
+   ],
+   "born": 14
+  },
+  {
+   "uid": 65,
+   "B": 339,
+   "activation": "tanh",
+   "age": 1,
+   "fitness": 0.958337904393867,
+   "parents": [
+    58,
+    62
+   ],
+   "born": 14
+  },
+  {
+   "uid": 66,
+   "B": 20,
+   "activation": "tanh",
+   "age": 1,
+   "fitness": 0.9598517774467961,
+   "parents": [
+    63,
+    59
+   ],
+   "born": 14
+  },
+  {
+   "uid": 67,
+   "B": 27,
+   "activation": "tanh",
+   "age": 1,
+   "fitness": 0.9594044838259042,
+   "parents": [
+    54,
+    62
+   ],
+   "born": 14
+  },
+  {
+   "uid": 68,
+   "B": 45,
+   "activation": "tanh",
+   "age": 0,
+   "fitness": 0.9599985247656484,
+   "parents": [
+    64,
+    65
+   ],
+   "born": 15
+  },
+  {
+   "uid": 69,
+   "B": 20,
+   "activation": "tanh",
+   "age": 0,
+   "fitness": 0.9598517774467961,
+   "parents": [
+    60,
+    56
+   ],
+   "born": 15
+  },
+  {
+   "uid": 70,
+   "B": 18,
+   "activation": "tanh",
+   "age": 0,
+   "fitness": 0.9603604946526415,
+   "parents": [
+    58,
+    63
+   ],
+   "born": 15
+  },
+  {
+   "uid": 71,
+   "B": 51,
+   "activation": "tanh",
+   "age": 0,
+   "fitness": 0.9594781968313949,
+   "parents": [
+    59,
+    56
+   ],
+   "born": 15
+  }
+ ],
+ "repairs": 2,
+ "flips": 51,
+ "crossovers": 54,
+ "copies": 6,
+ "result": {
+  "B": 18,
+  "activation": "tanh",
+  "fitness": 0.9603604946526415
+ },
+ "best_ever": {
+  "B": 18,
+  "activation": "tanh",
+  "fitness": 0.9603604946526415,
+  "uid": 63
+ },
+ "seconds": 1301.156063079834,
+ "trainings": 53
+}

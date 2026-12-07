@@ -1,0 +1,67 @@
+/Users/ozgunbaris/Documents/Northwestern/Second_Year/Fall/RL/HWs/mlds-rl-assignment4/automl/bo.py:40: UserWarning: Non-float parameters are experimental and may not work as expected. Exercise caution when using them and please report any issues you encounter.
+  opt = BayesianOptimization(f=black_box, pbounds=PBOUNDS, random_state=seed, verbose=verbose,
+|   iter    |  target   |   log2B   | activa... |
+-------------------------------------------------
+  trained B= 157 sigmoid seed 0: F1 0.9463 (converged, 38367 steps, 64 s)
+| 1         | 0.9463480 | 7.2928810 | sigmoid   |
+  trained B= 536 sigmoid seed 0: F1 0.9474 (converged, 40950 steps, 140 s)
+| 2         | 0.9473986 | 9.0655944 | sigmoid   |
+  trained B= 214 tanh    seed 0: F1 0.9583 (converged, 24300 steps, 46 s)
+| 3         | 0.9582993 | 7.7413821 | tanh      |
+  trained B=  99 tanh    seed 0: F1 0.9583 (converged, 24332 steps, 32 s)
+| 4         | 0.9583379 | 6.6255232 | tanh      |
+  trained B=  20 relu    seed 0: F1 0.9571 (converged, 15621 steps, 10 s)
+| 5         | 0.9571161 | 4.3402778 | relu      |
+  trained B=  54 tanh    seed 0: F1 0.9599 (converged, 27213 steps, 27 s)
+| 6         | 0.9599397 | 5.7617009 | tanh      |
+  trained B=  16 tanh    seed 0: F1 0.9604 (converged, 31416 steps, 17 s)
+| 7         | 0.9603641 | 4.0       | tanh      |
+  trained B=  16 sigmoid seed 0: F1 0.9501 (converged, 46172 steps, 30 s)
+| 8         | 0.9500648 | 4.0       | sigmoid   |
+  trained B=  56 relu    seed 0: F1 0.9551 (converged, 16592 steps, 19 s)
+| 9         | 0.9550624 | 5.7948325 | relu      |
+  trained B=  28 tanh    seed 0: F1 0.9600 (converged, 23392 steps, 17 s)
+| 10        | 0.9599683 | 4.8223623 | tanh      |
+  trained B=1024 tanh    seed 0: F1 0.9583 (converged, 24856 steps, 221 s)
+| 11        | 0.9583379 | 10.0      | tanh      |
+  trained B=1024 relu    seed 0: F1 0.9540 (converged, 17784 steps, 127 s)
+| 12        | 0.9539575 | 10.0      | relu      |
+  trained B= 484 tanh    seed 0: F1 0.9583 (converged, 26544 steps, 70 s)
+| 13        | 0.9583379 | 8.9175391 | tanh      |
+  trained B=  20 tanh    seed 0: F1 0.9599 (converged, 25146 steps, 9 s)
+| 14        | 0.9598517 | 4.3271612 | tanh      |
+  trained B=  40 tanh    seed 0: F1 0.9594 (converged, 23302 steps, 9 s)
+| 15        | 0.9593977 | 5.3206197 | tanh      |
+  trained B= 262 relu    seed 0: F1 0.9545 (converged, 16320 steps, 26 s)
+| 16        | 0.9545016 | 8.0345664 | relu      |
+  trained B= 320 tanh    seed 0: F1 0.9578 (converged, 24240 steps, 70 s)
+| 17        | 0.9577823 | 8.3231299 | tanh      |
+  trained B=  69 tanh    seed 0: F1 0.9594 (converged, 25530 steps, 41 s)
+| 18        | 0.9594286 | 6.0980521 | tanh      |
+  trained B= 723 tanh    seed 0: F1 0.9583 (converged, 24860 steps, 118 s)
+| 19        | 0.9583379 | 9.4980245 | tanh      |
+  trained B=  17 tanh    seed 0: F1 0.9599 (converged, 25984 steps, 16 s)
+| 20        | 0.9599036 | 4.0464546 | tanh      |
+  trained B=  47 sigmoid seed 0: F1 0.9537 (converged, 53460 steps, 67 s)
+| 21        | 0.9537045 | 5.5550307 | sigmoid   |
+  trained B= 116 relu    seed 0: F1 0.9540 (converged, 15972 steps, 20 s)
+| 22        | 0.9539787 | 6.8613347 | relu      |
+  trained B=  32 relu    seed 0: F1 0.9551 (converged, 14280 steps, 9 s)
+| 23        | 0.9551056 | 5.0066712 | relu      |
+  trained B= 506 relu    seed 0: F1 0.9545 (converged, 18368 steps, 34 s)
+| 24        | 0.9545129 | 8.9825648 | relu      |
+  trained B= 147 tanh    seed 0: F1 0.9583 (converged, 24336 steps, 42 s)
+| 25        | 0.9582993 | 7.1999823 | tanh      |
+  trained B=  16 relu    seed 0: F1 0.9588 (converged, 19516 steps, 12 s)
+| 26        | 0.9587951 | 4.0       | relu      |
+  trained B=1024 sigmoid seed 0: F1 0.9484 (converged, 44512 steps, 165 s)
+| 27        | 0.9483975 | 10.0      | sigmoid   |
+  trained B=  24 tanh    seed 0: F1 0.9599 (converged, 25440 steps, 13 s)
+| 28        | 0.9599127 | 4.5816262 | tanh      |
+  trained B=  33 tanh    seed 0: F1 0.9594 (converged, 22638 steps, 15 s)
+| 29        | 0.9594216 | 5.0454858 | tanh      |
+  trained B=  48 tanh    seed 0: F1 0.9595 (converged, 24963 steps, 15 s)
+| 30        | 0.9594781 | 5.5760900 | tanh      |
+=================================================
+
+BO result {'B': 16, 'activation': 'tanh', 'log2B': 4.0, 'fitness': 0.9603641248754513} 30 trainings, 1634 s

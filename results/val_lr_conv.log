@@ -1,0 +1,18 @@
+  trained B=  64 relu    seed 0: F1 0.9493 (converged, 24752 steps, 24 s)
+  trained B=  16 relu    seed 0: F1 0.9555 (converged, 46648 steps, 29 s)
+  trained B=  16 tanh    seed 0: F1 0.9519 (converged, 44744 steps, 30 s)
+  trained B=  64 tanh    seed 0: F1 0.9498 (converged, 38437 steps, 38 s)
+  trained B= 256 relu    seed 0: F1 0.9513 (converged, 31680 steps, 47 s)
+  trained B= 256 tanh    seed 0: F1 0.9498 (converged, 39000 steps, 69 s)
+  trained B=1024 relu    seed 0: F1 0.9518 (converged, 32136 steps, 111 s)
+  trained B=1024 tanh    seed 0: F1 0.9492 (converged, 38688 steps, 134 s)
+  trained B=  16 relu    seed 0: F1 0.9642 (converged, 10472 steps, 6 s)
+  trained B=  64 relu    seed 0: F1 0.9582 (converged, 8687 steps, 7 s)
+  trained B= 256 relu    seed 0: F1 0.9539 (converged, 6720 steps, 9 s)
+  trained B=  64 tanh    seed 0: F1 0.9620 (converged, 14756 steps, 13 s)
+  trained B=  16 tanh    seed 0: F1 0.9626 (converged, 29036 steps, 14 s)
+  trained B= 256 tanh    seed 0: F1 0.9589 (converged, 12000 steps, 19 s)
+  trained B=1024 relu    seed 0: F1 0.9534 (converged, 6864 steps, 20 s)
+  trained B=1024 tanh    seed 0: F1 0.9583 (converged, 10088 steps, 29 s)
+[lr_sensitivity] done
+[convergence_rule] done

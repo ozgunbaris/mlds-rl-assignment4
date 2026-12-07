@@ -1,0 +1,47 @@
+{
+ "bo/cache.json": {
+  "trainings": 30,
+  "stops": {
+   "converged": 30
+  },
+  "max_steps": 53460,
+  "median_steps": 24596.0
+ },
+ "ga/cache.json": {
+  "trainings": 53,
+  "stops": {
+   "converged": 53
+  },
+  "max_steps": 60918,
+  "median_steps": 24732.0
+ },
+ "grid/cache.json": {
+  "trainings": 117,
+  "stops": {
+   "converged": 117
+  },
+  "max_steps": 59400,
+  "median_steps": 23688.0
+ },
+ "lr_check/cache_lr0.03.json": {
+  "trainings": 8,
+  "stops": {
+   "converged": 8
+  },
+  "max_steps": 46648,
+  "median_steps": 38562.5
+ },
+ "lr_check/cache_lr0.3.json": {
+  "trainings": 8,
+  "stops": {
+   "converged": 8
+  },
+  "max_steps": 29036,
+  "median_steps": 10280.0
+ },
+ "step_limit": 150000,
+ "patience_steps": 3000,
+ "ga_proposals": 72,
+ "ga_trainings": 53,
+ "ga_last_generation_ties": 2
+}

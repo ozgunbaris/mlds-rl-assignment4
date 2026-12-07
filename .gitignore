@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# the course data (Canvas, Files) is not redistributed; put train_data.npy and test_data.npy in data/
+data
+data/
+results/**/*.tmp
+report/*.aux
+report/*.log
+report/*.out
+report/report_build.md
+nohup.out

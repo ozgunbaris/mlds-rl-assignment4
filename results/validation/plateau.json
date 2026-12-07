@@ -1,0 +1,50 @@
+{
+ "relu_seed0_distinct": 13,
+ "relu_seed1_distinct": 13,
+ "relu_seed2_distinct": 12,
+ "sigmoid_seed0_distinct": 12,
+ "sigmoid_seed1_distinct": 11,
+ "sigmoid_seed2_distinct": 12,
+ "tanh_seed0_distinct": 10,
+ "tanh_seed1_distinct": 11,
+ "tanh_seed2_distinct": 13,
+ "runs": {
+  "16_seed0": {
+   "f": 0.9603641248754513,
+   "errors": 74,
+   "best_step": 26656
+  },
+  "128_seed0": {
+   "f": 0.9582993848079777,
+   "errors": 78,
+   "best_step": 21240
+  },
+  "512_seed0": {
+   "f": 0.9577823825476317,
+   "errors": 79,
+   "best_step": 21525
+  },
+  "1024_seed0": {
+   "f": 0.958337904393867,
+   "errors": 78,
+   "best_step": 21840
+  },
+  "512_seed1": {
+   "f": 0.95537883828651,
+   "errors": 83,
+   "best_step": 19320
+  }
+ },
+ "disagreements": {
+  "B16s0_vs_B128s0": 19,
+  "B16s0_vs_B512s0": 20,
+  "B16s0_vs_B1024s0": 19,
+  "B16s0_vs_B512s1": 36,
+  "B128s0_vs_B512s0": 1,
+  "B128s0_vs_B1024s0": 2,
+  "B128s0_vs_B512s1": 33,
+  "B512s0_vs_B1024s0": 1,
+  "B512s0_vs_B512s1": 32,
+  "B1024s0_vs_B512s1": 33
+ }
+}
